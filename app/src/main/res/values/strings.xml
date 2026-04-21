@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">pm25week3</string>
+    <string name="submit_button">Submit</string>
+    <string name="input_label">Enter text</string>
 </resources>
